@@ -1,2 +1,2 @@
 # All-Assignment -Cods
-Fixey Edue Asgnment Full Cod
+Fixey Edue Assignment  Full Cod
